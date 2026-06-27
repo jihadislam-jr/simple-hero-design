@@ -1,0 +1,93 @@
+/* Basic Setup */
+* {
+    margin: 0px;
+    padding: 0px;
+}
+/* All Buttons */
+button {
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+}
+/* Hero Section Style */
+.hero-container {
+    padding: 100px;
+    background: black;
+    color: white;
+    text-align: center;
+}
+.hero-container h1 {
+    font-size: 50px;
+    text-transform: uppercase;
+}
+.hero-container p {
+    font-size: 20px;
+    margin: 20px;
+}
+.hero-container button {
+    padding: 10px 20px;
+    background: white;
+    color: black;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+.hero-container button:hover {
+    background: bisque;
+    color: black;
+    transition: 0.5s;
+}
+/* Services Section Style */
+.service-heading {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 40px;
+}
+.service-container {
+    padding: 50px;
+    display: flex;
+    gap: 30px;
+}
+.single-service {
+    padding: 20px;
+    border: 1px solid black;
+    border-top-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+    transition: 0.5s;
+}
+.single-service:hover {
+    margin-top: -10px;
+    transition: 0.5s;
+}
+.single-service .text-container button {
+    background-color: bisque;
+    color: black;
+    padding: 10px 20px;
+    margin-top: 10px;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+.single-service .text-container button:hover {
+    background-color: black;
+    color: white;
+    transition: 0.5s;
+}
+.icon-container span {
+    font-size: 30px;
+    color: white;
+    background-color: black;
+    border-radius: 50%;
+    padding: 10px;
+    
+}
+.text-container h2 {
+    font-size: 30px;
+    margin: 10px 0px;
+}
+text-container p {
+    font-size: 20px;
+    margin: 10px 0px;
+}
+.custom-bg {
+    box-shadow: 2px 2px 10px black;
+    background-color: rgb(255, 251, 247);
+}
